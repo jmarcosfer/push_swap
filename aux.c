@@ -6,19 +6,22 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:23:26 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/11/30 15:13:11 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/01 13:09:36 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	check_len(int a[])
+int	check_len(t_list *a)
 {
 	int	i;
 
 	i = 0;
-	while (a[i])
+	while (a->next)
+	{
 		i++;
+		a = a->next;
+	}
 	return (i);
 }
 

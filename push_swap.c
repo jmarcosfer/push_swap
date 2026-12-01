@@ -6,13 +6,13 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:24:11 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/11/30 15:29:40 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/01 12:30:45 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-double	disorder(int a[])
+double	disorder(t_list *a)
 {
 	int	i;
 	int	j;
@@ -39,14 +39,14 @@ double	disorder(int a[])
 	res = (miss / cont) * 100;
 	return (res); 
 }
-void	push_swap(int a[], int len)
+void	push_swap(t_list *a)
 {
-	int	b[len];
+	t_list	*b;
 	int	i;
 	
 	i = 0;
 	printf("DISORDER: %f%%\n", disorder(a));
-	while (a[i])
+	while (a->content)
 	{
 		printf("%i\n", a[i]);
 		i++;

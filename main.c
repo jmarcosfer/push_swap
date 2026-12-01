@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/11/30 14:10:16 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/01 13:09:27 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,18 +15,24 @@
 int	main(int argc, char *argv[])
 {
 	int	i;
-	int	stack[argc - 1];
+	t_list	*stack;
+	t_list	*head;
 
 	i = 1;
 	if (argc > 1)
 	{
+		stack->content = ft_atoi(argv[i]);
+		head = stack;
+		i++;
 		while (i != argc)
 		{
-			stack[i - 1] = ft_atoi(argv[i]);
+			stack->content = ft_atoi(argv[i]);
 			i++;
+			stack = stack->next;
 		}
-		stack[i - 1] = '\0';
-		push_swap(stack, argc - 1);
+		stack->next = NULL;
+		stack = head;
+		push_swap(stack);
 	}
 	else
 		return (1);
