@@ -6,11 +6,23 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:23:26 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/01 13:09:36 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/03 12:52:46 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+t_list	*ft_lstnew(int content)
+{
+	t_list	*node;
+
+	node = malloc(sizeof(t_list));
+	if (!node)
+		return (NULL);
+	node->content = content;
+	node->next = NULL;
+	return (node);
+}
 
 int	check_len(t_list *a)
 {

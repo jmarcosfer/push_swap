@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/01 13:31:32 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/03 12:54:01 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,19 +19,26 @@
 
 typedef struct s_list
 {
-	int			*content;
+	int			content;
 	struct s_list	*next;
 }	t_list;
 
 int		main(int argc, char *argv[]);
 int		ft_atoi(const char *nptr);
+t_list	*ft_lstnew(int content);
 void	push_swap(t_list *a);
-double	disorder(t_list *a);
+//double	disorder(t_list *a);
 int		check_len(t_list *a);
 void	sa(t_list **a);
-void	ba(t_list **b);
-void	ss(int *a[], int *b[]);
+void	sb(t_list **b);
+void	ss(t_list **a, t_list **b);
 void	pa(t_list **a, t_list **b);
 void	pb(t_list **a, t_list **b);
+void	ra(t_list **a);
+void	rb(t_list **b);
+void	rr(t_list **a, t_list **b);
+void	rra(t_list **a);
+void	rrb(t_list **b);
+void	rrr(t_list **a, t_list **b);
 
 #endif

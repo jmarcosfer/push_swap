@@ -6,13 +6,13 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:24:11 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/01 12:30:45 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:15:10 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-double	disorder(t_list *a)
+/*double	disorder(t_list *a)
 {
 	int	i;
 	int	j;
@@ -38,18 +38,29 @@ double	disorder(t_list *a)
 	}
 	res = (miss / cont) * 100;
 	return (res); 
-}
+}*/
 void	push_swap(t_list *a)
 {
 	t_list	*b;
-	int	i;
-	
-	i = 0;
-	printf("DISORDER: %f%%\n", disorder(a));
-	while (a->content)
+	b = NULL;
+	pb(&a, &b);
+	rra(&a);
+	pb(&a, &b);
+	ss(&a, &b);
+	rrr(&a, &b);
+	pa(&a, &b);
+	printf("%s\n", "STACK A");
+	while (a->next)
 	{
-		printf("%i\n", a[i]);
-		i++;
+		printf("%i\n", a->content);
+		a = a->next;
 	}
-	b[0] = a[0];
+	printf("%i\n", a->content);
+	printf("%s\n", "STACK B");
+	while (b->next)
+	{
+		printf("%i\n", b->content);
+		b = b->next;
+	}
+	printf("%i\n", b->content);
 }
