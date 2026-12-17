@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/15 14:18:07 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/17 15:13:31 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,27 +15,37 @@
 int	main(int argc, char *argv[])
 {
 	int	i;
-	//int	j;
+	int	j;
+	int	*array;
 	t_list	*stack;
 	t_list	*head;
 
-	i = 2;
-	//j = 0;
+	i = 1;
+	j = 0;
 	if (argc > 1)
 	{
-		//while (argv[j])
-		//{
-			//if (argv[j][0] == '-' && argv[j][1] == '-')
-			//	strat_select(argv[j]);
-			//j++;
-		//}
-		stack = ft_lstnew(ft_atoi(argv[1]));
-		head = stack;
-		while (i < argc)
+		while (argv[i])
 		{
-			stack->next = ft_lstnew(ft_atoi(argv[i]));
+			if (argv[i][0] == '-' && argv[i][1] == '-')
+				strat_select(argv[j]);
+			else
+			{
+				if (check_num(argv[i]) != 0)
+					return (1);
+				if (i == 1)
+				{
+					stack = ft_lstnew(ft_atoi(argv[1]));
+					head = stack;
+				}
+				array = get_numbers(argv[i]);
+				while (array[j])
+				{
+					stack->next = ft_lstnew(array[j]);
+					stack = stack->next;
+					j++;
+				}
+			}
 			i++;
-			stack = stack->next;
 		}
 		stack->next = NULL;
 		push_swap(head);
@@ -44,3 +54,4 @@ int	main(int argc, char *argv[])
 		return (1);
 	return (0);
 }
+

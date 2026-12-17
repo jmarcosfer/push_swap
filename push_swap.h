@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/03 12:54:01 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/17 15:18:38 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,16 @@ int		main(int argc, char *argv[]);
 int		ft_atoi(const char *nptr);
 t_list	*ft_lstnew(int content);
 void	push_swap(t_list *a);
+char	**ft_split(char const *s, char c);
+size_t	ft_strlen(const char *s);
+int	ft_isdigit(int c);
+int	ft_isspace(int c);
+int strat_select(char *str);
+int check_num(char *str);
+int *get_numbers(char *str);
+int *from_str(char *str);
+void	*ft_calloc(size_t nmemb, size_t size);
+void	ft_bzero(void *s, size_t n);
 //double	disorder(t_list *a);
 int		check_len(t_list *a);
 void	sa(t_list **a);

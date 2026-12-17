@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:23:26 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/03 12:52:46 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/17 15:16:32 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,4 +61,56 @@ int	ft_atoi(const char *nptr)
 	}
 	val = val * sign;
 	return (val);
+}
+int	ft_isdigit(int c)
+{
+	if (c >= '0' && c <= '9')
+		return (1);
+	else
+		return (0);
+}
+
+size_t	ft_strlen(const char *s)
+{
+	int	i;
+
+	i = 0;
+	while (s[i] != '\0')
+		i++;
+	return (i);
+}
+int	ft_isspace(int c)
+{
+	if(c >= 9 && c <= 13)
+		return (1);
+	else
+		return(0);
+}
+
+void	*ft_calloc(size_t nmemb, size_t size)
+{
+	unsigned char	*array;
+
+	if (size != 0 && (size_t)-1 / size < nmemb)
+		return (NULL);
+	array = malloc(nmemb * size);
+	if (!array)
+		return (NULL);
+	ft_bzero(array, nmemb * size);
+	return (array);
+}
+
+void	ft_bzero(void *s, size_t n)
+{
+	unsigned char	*b;
+	size_t			i;
+
+	i = n;
+	b = s;
+	while (i > 0)
+	{
+		*b = '\0';
+		b++;
+		i--;
+	}
 }
