@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:24:11 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 13:12:34 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:49:15 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,11 +39,12 @@
 	res = (miss / cont) * 100;
 	return (res); 
 }*/
-void	push_swap(t_list *a)
+void	push_swap(t_list *a, int strat)
 {
 	t_list	*b;
 	b = NULL;
-	printf("%s\n", "STACK A");
+	printf("STRATEGY %i\n", strat);
+	printf("STACK A\n");
 	while (a->next)
 	{
 		printf("%i\n", a->content);

@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:23:26 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 12:16:11 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:37:14 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -111,4 +111,14 @@ void	ft_bzero(void *s, size_t n)
 		b++;
 		i--;
 	}
+}
+
+int	ft_strcmp(const char *s1, const char *s2)
+{
+	while (*s1 || *s2)
+	{
+		if (*s1++ != *s2++)
+			return ((unsigned char)*--s1 - (unsigned char)*--s2);
+	}
+	return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 12:06:07 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 13:18:43 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:30:09 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,10 +41,11 @@ int *get_numbers(char *str)
         return (from_str(str));
     else if (!ft_isspace(str[0]))
     {
-        res = malloc(sizeof(int) * i);
+        res = malloc(sizeof(int) * 2);
         if (!res)
             return(NULL);
-        res[0] = atoi(str);
+        res[0] = 1;
+        res[1] = atoi(str);
         return (res);
     }
     return (NULL);
@@ -53,6 +54,7 @@ int *get_numbers(char *str)
 int *from_str(char *str)
 {
     int i;
+    int j;
     char **array;
     int *res;
     
@@ -60,14 +62,17 @@ int *from_str(char *str)
     array = ft_split(str, ' ');
     while (array[i])
         i++;
-    res = malloc((sizeof(int) * i) + 1);
+    res = malloc(sizeof(int) * (i + 1));
     if (!res)
         return (NULL);
+    res[0] = i;
     i = 0;
+    j = 1;
     while (array[i])
     {
-        res[i] = atoi(array[i]);
+        res[j] = atoi(array[i]);
         i++;
+        j++;
     }
     return (res);
 }

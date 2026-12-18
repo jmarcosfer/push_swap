@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 12:51:29 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:48:11 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,9 @@ typedef struct s_list
 int		main(int argc, char *argv[]);
 int		ft_atoi(const char *nptr);
 t_list	*ft_lstnew(int content);
-void	push_swap(t_list *a);
+void	push_swap(t_list *a, int strat);
 char	**ft_split(char const *s, char c);
+int	ft_strcmp(const char *s1, const char *s2);
 size_t	ft_strlen(const char *s);
 int	ft_isdigit(int c);
 int	ft_isspace(int c);
