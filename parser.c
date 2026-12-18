@@ -6,17 +6,11 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 12:06:07 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 12:20:42 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 13:18:43 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-int strat_select(char *str)
-{
-    printf("%s", str);
-    return (1);
-}
 
 int check_num(char *str)
 {
@@ -25,7 +19,8 @@ int check_num(char *str)
     i = 0;
     while(str[i])
     {
-        if (ft_isdigit(str[i]) == 0 && ft_isspace(str[i]) == 0)
+        if (ft_isdigit(str[i]) == 0 && ft_isspace(str[i]) == 0
+        && str[i] != '+' && str[i] != '-')
             return (1);
         i++;
     }
@@ -46,7 +41,7 @@ int *get_numbers(char *str)
         return (from_str(str));
     else if (!ft_isspace(str[0]))
     {
-        res = malloc(sizeof(int) + 1);
+        res = malloc(sizeof(int) * i);
         if (!res)
             return(NULL);
         res[0] = atoi(str);
@@ -77,3 +72,13 @@ int *from_str(char *str)
     return (res);
 }
 
+int check_repeated(t_list *list, int num)
+{
+    while (list)
+    {
+        if (list->content == num)
+            return (1);
+        list = list->next;
+    }
+    return (0);
+}

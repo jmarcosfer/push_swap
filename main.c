@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 12:31:49 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 13:16:05 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,11 +38,13 @@ int	main(int argc, char *argv[])
 				{
 					if (i == 1 && j == 0)
 					{
-						stack = ft_lstnew(ft_atoi(argv[1]));
+						stack = ft_lstnew(array[j]);
 						head = stack;
 					}
 					else
 					{
+						if (check_repeated(head, array[j]))
+							return(1);
 						stack->next = ft_lstnew(array[j]);
 						stack = stack->next;
 					}

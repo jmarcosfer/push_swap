@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/17 15:18:38 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 12:51:29 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,6 +35,7 @@ int strat_select(char *str);
 int check_num(char *str);
 int *get_numbers(char *str);
 int *from_str(char *str);
+int check_repeated(t_list *list, int num);
 void	*ft_calloc(size_t nmemb, size_t size);
 void	ft_bzero(void *s, size_t n);
 //double	disorder(t_list *a);
