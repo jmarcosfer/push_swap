@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jmarcos <jmarcos@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 12:51:29 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 13:37:45 by jmarcos          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ int *from_str(char *str);
 int check_repeated(t_list *list, int num);
 void	*ft_calloc(size_t nmemb, size_t size);
 void	ft_bzero(void *s, size_t n);
-//double	disorder(t_list *a);
+double	disorder(t_list *a);
 int		check_len(t_list *a);
 void	sa(t_list **a);
 void	sb(t_list **b);

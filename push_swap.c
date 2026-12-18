@@ -3,42 +3,31 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jmarcos <jmarcos@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:24:11 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 13:12:34 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 13:37:24 by jmarcos          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-/*double	disorder(t_list *a)
+double	disorder(t_list *a)
 {
-	int	i;
-	int	j;
-	double	miss;
-	double	res;
-	double	cont;
+	double	mistakes;
+	double	pairs;
 
-	i = 0;
-	j = 0;
-	miss = 0;
-	cont = 0;
-	res = 0;
-	while (a[i])
+	mistakes = 0;
+	pairs = 0;
+	while (a->next)
 	{
-		while (a[j])
-		{
-			cont++;
-			if (a[i] > a[j])
-				miss++;
-			j++;
-		}
-		i++;
+		pairs++;
+		if (a->content > (a->next)->content)
+			mistakes++;
+		a = a->next;
 	}
-	res = (miss / cont) * 100;
-	return (res); 
-}*/
+	return ((mistakes / pairs) * 100); 
+}
 void	push_swap(t_list *a)
 {
 	t_list	*b;

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jmarcos <jmarcos@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 13:16:05 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 13:37:35 by jmarcos          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,6 +55,7 @@ int	main(int argc, char *argv[])
 			i++;
 		}
 		stack->next = NULL;
+		printf("Disorder: %.1f%%\n", disorder(head));
 		push_swap(head);
 	}
 	else
