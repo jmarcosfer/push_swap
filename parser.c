@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 12:06:07 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/17 15:18:35 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 12:20:42 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int check_num(char *str)
     i = 0;
     while(str[i])
     {
-        if (ft_isdigit(str[i]) == 0 || ft_isspace(str[i]) == 0)
+        if (ft_isdigit(str[i]) == 0 && ft_isspace(str[i]) == 0)
             return (1);
         i++;
     }

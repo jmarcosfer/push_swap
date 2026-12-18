@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:24:11 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/17 15:18:33 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 12:23:27 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,11 +50,4 @@ void	push_swap(t_list *a)
 		a = a->next;
 	}
 	printf("%i\n", a->content);
-	printf("%s\n", "STACK B");
-	while (b->next)
-	{
-		printf("%i\n", b->content);
-		b = b->next;
-	}
-	printf("%i\n", b->content);
 }

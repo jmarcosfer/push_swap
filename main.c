@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/17 15:13:31 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 12:31:49 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,24 +26,29 @@ int	main(int argc, char *argv[])
 	{
 		while (argv[i])
 		{
+			printf("ARGUMENTO: %s\n", argv[i]);
 			if (argv[i][0] == '-' && argv[i][1] == '-')
 				strat_select(argv[j]);
 			else
 			{
-				if (check_num(argv[i]) != 0)
+				if (check_num(argv[i]) == 1)
 					return (1);
-				if (i == 1)
-				{
-					stack = ft_lstnew(ft_atoi(argv[1]));
-					head = stack;
-				}
 				array = get_numbers(argv[i]);
 				while (array[j])
 				{
-					stack->next = ft_lstnew(array[j]);
-					stack = stack->next;
+					if (i == 1 && j == 0)
+					{
+						stack = ft_lstnew(ft_atoi(argv[1]));
+						head = stack;
+					}
+					else
+					{
+						stack->next = ft_lstnew(array[j]);
+						stack = stack->next;
+					}
 					j++;
 				}
+				j = 0;
 			}
 			i++;
 		}

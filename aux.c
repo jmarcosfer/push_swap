@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:23:26 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/17 15:16:32 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 12:16:11 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,10 +64,9 @@ int	ft_atoi(const char *nptr)
 }
 int	ft_isdigit(int c)
 {
-	if (c >= '0' && c <= '9')
+	if (c >= 48 && c <= 57)
 		return (1);
-	else
-		return (0);
+	return (0);
 }
 
 size_t	ft_strlen(const char *s)
@@ -81,10 +80,9 @@ size_t	ft_strlen(const char *s)
 }
 int	ft_isspace(int c)
 {
-	if(c >= 9 && c <= 13)
+	if((c >= 9 && c <= 13) || c == 32)
 		return (1);
-	else
-		return(0);
+	return(0);
 }
 
 void	*ft_calloc(size_t nmemb, size_t size)
