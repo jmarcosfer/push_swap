@@ -6,7 +6,7 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:17:16 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 14:50:13 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:55:30 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,6 +56,8 @@ int	main(int argc, char *argv[])
 			i++;
 		}
 		stack->next = NULL;
+		printf("Disorder: %.1f%%\n", disorder(head));
+		push_swap(head);
 		push_swap(head, strat);
 	}
 	else

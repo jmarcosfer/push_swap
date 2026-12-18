@@ -6,9 +6,10 @@
 /*   By: olana-vi <olana-vi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:19:35 by olana-vi          #+#    #+#             */
-/*   Updated: 2026/12/18 14:48:11 by olana-vi         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:56:40 by olana-vi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
@@ -39,7 +40,7 @@ int *from_str(char *str);
 int check_repeated(t_list *list, int num);
 void	*ft_calloc(size_t nmemb, size_t size);
 void	ft_bzero(void *s, size_t n);
-//double	disorder(t_list *a);
+double	disorder(t_list *a);
 int		check_len(t_list *a);
 void	sa(t_list **a);
 void	sb(t_list **b);
